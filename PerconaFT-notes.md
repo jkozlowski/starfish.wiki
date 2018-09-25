@@ -1,5 +1,6 @@
 Repo: https://github.com/percona/PerconaFT
 
-* ft/logger/* - WAL 
+WAL:
+- Located in ft/logger/*
 
 
