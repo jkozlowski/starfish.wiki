@@ -5,3 +5,7 @@ WAL:
 
 https://github.com/percona/PerconaFT/wiki/TokuFT-Internals
 
+Entry points:
+
+src/ydb_txn.cc:toku_txn_begin
+
