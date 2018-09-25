@@ -8,4 +8,5 @@ https://github.com/percona/PerconaFT/wiki/TokuFT-Internals
 Entry points:
 
 src/ydb_txn.cc:toku_txn_begin
+src/ydb_write.cc:toku_db_put
 
