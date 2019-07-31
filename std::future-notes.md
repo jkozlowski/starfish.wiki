@@ -1,0 +1,1 @@
+* https://github.com/aturon/rfcs/pull/16/files <- contains reasoning as to why LocalWaker was removed and implementation of a contained single-threaded executor.
